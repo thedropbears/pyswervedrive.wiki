@@ -1,5 +1,5 @@
 In our pyswervedrive library, we use a right-handed coordinate system, with the x-axis facing forward out the robot.
 
-![](https://i.stack.imgur.com/0hxY1.png)
+<a href="url"><img src="https://i.stack.imgur.com/0hxY1.png" align="left" height="48" width="48" ></a>
 
-We describe our angular velocity (or angular velocity command) using a vector of 3 numbers - vx, vy, and vz. In this context, vx and vy are the linear velocities along the x and y axis in m/s, whereas *vz is angular velocity in radians/s* (as there, at least yet, is no need for us to specify an up/down linear velocity with vz - flying game confirmed? ;P).
+We describe our velocity state or command using a 3 numbers - vx, vy, and vz. In the context of our swerve software, vx and vy are the linear velocities along the x and y axis in m/s, whereas *vz is angular velocity in radians/s* (as there, at least yet, is no need for us to specify an up/down linear velocity with vz - flying game confirmed? ;P).

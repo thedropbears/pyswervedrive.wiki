@@ -1,6 +1,7 @@
 ## Module Steer
 * BAG Motor (currently) connected to VersaPlanetary 100:1 gearbox used for steering
 * Note that encoder is on *output*, meaning it is [in fact 1:1 with steering of module](https://github.com/thedropbears/pyswervedrive/wiki/Encoders), so do not need to worry about gear ratio.
+    * This library only intends to support 1:1 absolute encoding for steer encoders, so this ratio is not reconfigurable.
 * There is a lot of play in the module rotation itself (probably around +-10 degrees). This can be measured by the software, however, as most of the play is *in* the gearbox (which comes before the encoder in the rotation power transmission).
 
 

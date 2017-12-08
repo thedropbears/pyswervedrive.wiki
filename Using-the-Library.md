@@ -21,10 +21,18 @@ class Robot(magicbot.MagicRobot):
     ...
 ```
 
-If you want to use the SwerveChassis with it, you will need to also create an injectable list of the modules we you want to use as a member of your Robot class. This should be *after* the module objects get initialized by magicbot, so you need to put the code to create the list in ```createObjects```
+If you want to use the SwerveChassis with it, you will need to create a magic instance of the SwerveChassis, and also make an injectable list of the modules we you want to use as a member of your Robot class. This should be *after* the module objects get initialized by magicbot, so you need to put the code to create the list in ```createObjects```.
 
 ```
+from pyswervedrive.swervechassis import SwerveChassis
+
+class Robot(magicbot.MagicRobot):
+    # Magic module creation/config here
+
+    # Swerve chassis
+    chassis = SwerveChassis
+ 
     def createObjects(self):
-        # MUST be named self.modules
+        # List of modules to be injected into SwerveChassis. **MUST** be self.modules
         self.modules = [self.module_a, ... ]
 ```

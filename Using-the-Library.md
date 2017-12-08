@@ -33,6 +33,7 @@ class Robot(magicbot.MagicRobot):
     chassis = SwerveChassis
  
     def createObjects(self):
-        # List of modules to be injected into SwerveChassis. **MUST** be self.modules
+        # List of modules to be injected into SwerveChassis.
+        # **MUST** be self.modules
         self.modules = [self.module_a, ... ]
 ```

@@ -8,3 +8,6 @@
 * Mini CIM motor connected to CIMCoder, with 5.43956:1 gear ratio
 * Encoder is on the *input* to the gear reduction, meaning that counts from the encoder must be scaled by the gear ratio to get the output movement, and there is significant play in the gear train which cannot be measured by our encoder
 * 3 inch Colson wheel driving
+
+## CAD
+If for any reason you require the CAD of the modules, you may access it [here](https://cad.onshape.com/documents/645dddf698c279b22b8a29b4/w/00a0bf28c8b67e956063c43c/e/c7963912b1ac55a7410f753a)

@@ -37,3 +37,5 @@ class Robot(magicbot.MagicRobot):
         # **MUST** be self.modules
         self.modules = [self.module_a, ... ]
 ```
+
+The `swerve` branch of [our magicbase repository](https://github.com/thedropbears/magicbase/tree/swerve) is configured to work out of the box with pyswervedrive (only requires cloning pyswervedrive into it, and the code should be ready to deploy).

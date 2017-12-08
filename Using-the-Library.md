@@ -1,0 +1,30 @@
+This package is for use with robotpy & magicbot, and is to be cloned/submodule'd/subtree'd/etc. into the same directory as your robot.py.
+
+To create SwerveModule instances, you need to tell magicbot to create a module and specify a configuration. This can be done like so:
+
+
+```
+from pyswervedrive.swervemodule import SwerveModule, SwerveModuleConfig
+
+class Robot(magicbot.MagicRobot):
+
+    module_a = SwerveModule
+    module_a_cfg = SwerveModuleConfig(
+        steer_talon_id=8, drive_talon_id=1, steer_enc_offset=0.261,
+        reverse_steer_direction=True, reverse_steer_encoder=True,
+        reverse_drive_direction=False, reverse_drive_encoder=False,
+        drive_enc_gear_reduction=5.43956, wheel_diameter_meters=2.54 * 3,
+        drive_motor_free_speed=700,
+        x_pos=0.3, y_pos=0.3)
+    module_b = SwerveModule
+    module_b_cfg = SwerveModuleConfig(
+    ...
+```
+
+If you want to use the SwerveChassis with it, you will need to also create an injectable list of the modules we you want to use as a member of your Robot class. This should be *after* the module objects get initialized by magicbot, so you need to put the code to create the list in ```createObjects```
+
+```
+    def createObjects(self):
+        # MUST be named self.modules
+        self.modules = [self.module_a, ... ]
+```

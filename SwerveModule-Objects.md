@@ -1,4 +1,5 @@
-##Configuration Options
+## Configuration Options
+
 The following are the field names in the `SwerveModuleConfig` `namedtuple`, used to specify module configuration (to be used as [specified here](https://github.com/thedropbears/pyswervedrive/wiki/Using-the-Library)):
 
 `steer_talon_id` - CAN Bus ID of the Talon SRX to be used for steering

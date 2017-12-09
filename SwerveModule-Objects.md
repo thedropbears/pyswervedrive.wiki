@@ -6,7 +6,7 @@ The following are what should be provided in the various fields in the `SwerveMo
 
 `drive_talon_id` - CAN Bus ID of the Talon SRX to be used for driving.
 
-`steer_enc_offset` - Steer encoder offset, in native encoder units (position reported by the Talon SRX when in the 0 position. MUST be wrapped to between 0 and 1 - range of 1 module revolution in native encoder units)
+`steer_enc_offset` - Steer encoder offset, in native encoder units (position reported by the Talon SRX when in the zero position - with the motor pointing forward on the robot. MUST be wrapped to between 0 and 1 - range of 1 module revolution in native encoder units)
 
 `reverse_steer_direction` - Boolean specifying whether to reverse the direction of the steer motor on the swerve module.
 

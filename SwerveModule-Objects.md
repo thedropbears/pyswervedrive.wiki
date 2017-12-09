@@ -24,4 +24,4 @@ The following are what should be provided in the various fields in the `SwerveMo
 
 `x_pos` - [x-position](https://github.com/thedropbears/pyswervedrive/wiki/Axis) of the module relative to the center of the robot, in meters.
 
-`y_pos` - [x-position](https://github.com/thedropbears/pyswervedrive/wiki/Axis) of the module relative to the center of the robot, in meters.
+`y_pos` - [y-position](https://github.com/thedropbears/pyswervedrive/wiki/Axis) of the module relative to the center of the robot, in meters.

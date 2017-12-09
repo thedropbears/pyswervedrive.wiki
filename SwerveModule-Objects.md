@@ -2,11 +2,11 @@
 
 The following are what should be provided in the various fields in the `SwerveModuleConfig` `namedtuple`, used to specify module configuration (to be used as [specified here](https://github.com/thedropbears/pyswervedrive/wiki/Using-the-Library)):
 
-`steer_talon_id` - CAN Bus ID of the Talon SRX to be used for steering
+`steer_talon_id` - CAN Bus ID of the Talon SRX to be used for steering.
 
-`drive_talon_id` - 
+`drive_talon_id` - CAN Bus ID of the Talon SRX to be used for driving.
 
-`steer_enc_offset` - 
+`steer_enc_offset` - Steer encoder offset, in native encoder units (position reported by the Talon SRX when in the 0 position. MUST be wrapped to between 0 and 1 - range of 1 module revolution in native encoder units)
 
 `reverse_steer_direction` - Boolean specifying whether to reverse the direction of the steer motor on the swerve module.
 
@@ -19,3 +19,9 @@ The following are what should be provided in the various fields in the `SwerveMo
 `drive_enc_gear_reduction` - Gear reduction from the drive encoder to the drive output shaft.
 
 `wheel_diameter_meters` - Wheel diameter in meters 
+
+`drive_motor_free_speed` - Free speed of the wheel (i.e. what does the SRX report as the velocity in open loop mode when 12V supplied - used to calculate feedforward term)
+
+`x_pos` - [x-position](https://github.com/thedropbears/pyswervedrive/wiki/Axis) of the module relative to the center of the robot, in meters.
+
+`y_pos` - [x-position](https://github.com/thedropbears/pyswervedrive/wiki/Axis) of the module relative to the center of the robot, in meters.

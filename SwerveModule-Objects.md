@@ -1,0 +1,10 @@
+##Configuration Options
+The following are the field names in the `SwerveModuleConfig` `namedtuple`, used to specify module configuration (to be used as [specified here](https://github.com/thedropbears/pyswervedrive/wiki/Using-the-Library)):
+`steer_talon_id` - CAN Bus ID of the Talon SRX to be used for steering
+`drive_talon_id` - 
+`steer_enc_offset` - 
+`reverse_steer_direction` - Boolean specifying whether to reverse the direction of the steer motor on the swerve module.
+`reverse_steer_encoder` - Boolean specifying whether to reverse the direction of the steer encoder relative to the direction of the command given to the steer motor (to be used if the feedback is going in the wrong direction).
+`reverse_drive_direction` - Boolean specifying whether to reverse the direction of the drive motor on the swerve module.
+`reverse_drive_encoder` - Boolean specifying whether to reverse the direction of the drive encoder relative to the direction of the command given to the drive motor (to be used if the feedback is going in the wrong direction).
+`` - 
